@@ -1,0 +1,230 @@
+.diagnostic-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.diagnostic-tab h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.diagnostic-tab h3 {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  animation: pulse 2s infinite;
+}
+
+.connection-status.connected {
+  background-color: rgba(76, 175, 80, 0.1);
+  border: 2px solid var(--success-color);
+  color: #2d5016;
+}
+
+.connection-status.disconnected {
+  background-color: rgba(244, 67, 54, 0.1);
+  border: 2px solid var(--danger-color);
+  color: #b71c1c;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.status-indicator {
+  font-size: 1.5rem;
+  animation: bounce 1s infinite;
+}
+
+.connection-status.disconnected .status-indicator {
+  animation: none;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.instruments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.instrument-card {
+  background-color: var(--surface);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: all 0.3s ease;
+}
+
+.instrument-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h3 {
+  color: white;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.device-status {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+}
+
+.card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.telemetry-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: var(--background);
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.telemetry-row:hover {
+  background-color: rgba(33, 150, 243, 0.08);
+}
+
+.telemetry-row label {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.telemetry-value {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.telemetry-value .value {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  min-width: 80px;
+  text-align: right;
+}
+
+.telemetry-value .status {
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-width: 100px;
+  text-align: right;
+}
+
+.telemetry-row.last {
+  border-top: 2px solid var(--border-color);
+  margin-top: 1rem;
+}
+
+.diagnostic-info {
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--primary-color);
+}
+
+.diagnostic-info h3 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.info-item {
+  padding: 1.5rem;
+  background-color: var(--background);
+  border-radius: 6px;
+}
+
+.info-item h4 {
+  color: var(--primary-color);
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.info-item p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .instruments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .connection-status {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .telemetry-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .telemetry-value {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .telemetry-value .value,
+  .telemetry-value .status {
+    text-align: left;
+  }
+}

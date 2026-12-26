@@ -1,0 +1,253 @@
+/* Notes Configuration Styles */
+
+.notes-config {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.notes-config h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 24px;
+  border-bottom: 2px solid #FF9800;
+  padding-bottom: 10px;
+}
+
+.notes-config h3 {
+  margin: 20px 0 12px 0;
+  color: #555;
+  font-size: 16px;
+}
+
+/* Saved Configs Section */
+.saved-configs-section {
+  margin-bottom: 20px;
+}
+
+.no-configs {
+  color: #999;
+  font-style: italic;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.configs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.config-item:hover {
+  background: #f0f0f0;
+  border-color: #FF9800;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.config-info {
+  flex: 1;
+}
+
+.config-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.config-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-save {
+  background: #FF9800;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.btn-save:hover {
+  background: #F57C00;
+}
+
+.btn-import {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.btn-import:hover {
+  background: #388E3C;
+}
+
+.btn-load {
+  background: #2196F3;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.btn-load:hover {
+  background: #1976D2;
+}
+
+.btn-export {
+  background: #FF9800;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.btn-export:hover {
+  background: #F57C00;
+}
+
+.btn-delete {
+  background: #F44336;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.btn-delete:hover {
+  background: #D32F2F;
+}
+
+/* Actions Section */
+.config-actions-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+/* Save Form */
+.save-form {
+  background: #fff9f0;
+  border: 2px solid #FF9800;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #FF9800;
+  box-shadow: 0 0 4px rgba(255, 152, 0, 0.3);
+}
+
+/* Info Box */
+.notes-info-box {
+  background: #fff3e0;
+  border-left: 4px solid #FF9800;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.notes-info-box h3 {
+  margin-top: 0;
+  color: #E65100;
+}
+
+.notes-info-box ul {
+  margin: 8px 0 0 20px;
+  padding: 0;
+  color: #333;
+}
+
+.notes-info-box li {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .notes-config {
+    padding: 16px;
+  }
+
+  .config-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .config-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .config-actions-section {
+    flex-direction: column;
+  }
+
+  .btn-save,
+  .btn-import {
+    min-width: 100%;
+  }
+}

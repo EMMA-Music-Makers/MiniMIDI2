@@ -1,0 +1,192 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                     📋 LLISTAT COMPLET DE FITXERS                          ║
+║                   Quins fitxers pujar a GitHub (amb detall)                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+══════════════════════════════════════════════════════════════════════════════
+1️⃣  CARPETA: src/  (100% d'estos fitxers)
+══════════════════════════════════════════════════════════════════════════════
+
+   src/
+   ├── App.tsx                           ✅ PUJAR
+   ├── main.tsx                          ✅ PUJAR
+   ├── index.css                         ✅ PUJAR
+   │
+   ├── components/                       ✅ PUJAR CARPETA SENCERA
+   │   ├── AppHeader.tsx
+   │   ├── ConfigTab.tsx
+   │   ├── DiagnosticTab.tsx
+   │   ├── GameTab.tsx                   ← PRINCIPALE: Joc Syntesia
+   │   ├── NotesConfig.tsx
+   │   └── SerialHandler.tsx
+   │
+   ├── services/                         ✅ PUJAR CARPETA SENCERA
+   │   ├── database.ts
+   │   ├── midi.ts
+   │   ├── serial.ts
+   │   └── soundfont.ts
+   │
+   ├── data/                             ✅ PUJAR CARPETA SENCERA
+   │   └── defaults.ts
+   │
+   ├── types/                            ✅ PUJAR CARPETA SENCERA
+   │   └── index.ts
+   │
+   └── styles/                           ✅ PUJAR CARPETA SENCERA
+       ├── global.css
+       ├── AppHeader.css
+       ├── ConfigTab.css
+       ├── GameTab.css
+       └── NotesConfig.css
+
+══════════════════════════════════════════════════════════════════════════════
+2️⃣  CARPETA: public/  (100% d'estos fitxers)
+══════════════════════════════════════════════════════════════════════════════
+
+   public/
+   ├── assets/                           ✅ PUJAR CARPETA SENCERA
+   │   └── scores/
+   │       ├── el-noi-de-la-mare.txt     ← Melodia de prova
+   │       └── tamborilero.txt           ← Melodia de prova
+   │
+   ├── favicon.ico                       ✅ PUJAR (si existeix)
+   └── manifest.json                     ✅ PUJAR (si existeix)
+
+══════════════════════════════════════════════════════════════════════════════
+3️⃣  FITXERS DE CONFIGURACIÓ (arrel del projecte)
+══════════════════════════════════════════════════════════════════════════════
+
+   ✅ package.json                        OBLIGATORI
+   ✅ package-lock.json                   OBLIGATORI
+   ✅ tsconfig.json                       OBLIGATORI
+   ✅ vite.config.js                      OBLIGATORI
+   ✅ index.html                          OBLIGATORI
+   ✅ .gitignore                          OBLIGATORI
+   ✅ .oxlintrc.json                      Configuració de lint
+
+══════════════════════════════════════════════════════════════════════════════
+4️⃣  DOCUMENTACIÓ PRINCIPAL (arrel del projecte)
+══════════════════════════════════════════════════════════════════════════════
+
+   ✅ README.md                           OBLIGATORI - Presentació
+   ✅ QUICKSTART.md                       RECOMANAT - Inici ràpid
+   ✅ REFERENCE.md                        RECOMANAT - Referència
+   ✅ DEVELOPMENT.md                      RECOMANAT - Arquitectura
+   ✅ TESTING.md                          RECOMANAT - Com testejar
+   ✅ CHECKLIST.md                        RECOMANAT - Seguiment
+   ✅ GITHUB_UPLOAD.md                    RECOMANAT - Guia upload
+   ✅ PREPARE_GITHUB.txt                  RECOMANAT - Resum ràpid
+   ✅ FILES_TO_UPLOAD.txt                 ESTE FITXER
+
+══════════════════════════════════════════════════════════════════════════════
+❌ FITXERS QUE NO PUJAR (estan en .gitignore)
+══════════════════════════════════════════════════════════════════════════════
+
+   ❌ node_modules/                       Se genera amb: npm install
+   ❌ dist/                               Se genera amb: npm run build
+   ❌ *.log                               Logs automàtics
+   ❌ .vscode/                            Configuració local VS Code
+   ❌ .idea/                              Configuració local JetBrains
+
+══════════════════════════════════════════════════════════════════════════════
+⚠️  FITXERS LOCALS (pots eliminar si vols netejar)
+══════════════════════════════════════════════════════════════════════════════
+
+   Estos NO es passen automàticament a .gitignore, però pots eliminar:
+
+   ⚠️ update-gamestab.js                 Script local de debug
+   ⚠️ TEST_PRESETS.js                    Script local de test
+   ⚠️ upload_minimimdi1.bat              Upload local Windows
+   ⚠️ upload_minimimdi1.ps1              Upload local Windows
+   ⚠️ setup.ps1                          Setup local Windows
+   ⚠️ setup.sh                           Setup local Linux/macOS
+   ⚠️ quick-links.mjs                    Utilitat local
+
+   Si els vols mantenir (per facilitar setup), pots incloure'ls.
+   Si els vols eliminar, fes-ho amb: git rm [file]
+
+══════════════════════════════════════════════════════════════════════════════
+📊 RESUM DE LÍNIES COMANDAMENT
+══════════════════════════════════════════════════════════════════════════════
+
+PAS 1: Verificar que tot compila sense errors
+   cd d:\Personal\Arduino\MiniMIDI\minimidi-pwa
+   npm run build
+   npm run lint
+
+PAS 2: Verificar que els fitxers correctes van a git
+   git status
+   
+   Esperat:
+   - src/           (Verd, llestos per pujar)
+   - public/        (Verd, llestos per pujar)
+   - package.json   (Verd, llestos per pujar)
+   - ... (docs .md)
+   
+   NO hauria d'apareixer:
+   - node_modules/
+   - dist/
+   - upload_*.bat
+   - upload_*.ps1
+
+PAS 3: Preparar primer commit
+   git add .
+   git commit -m "Initial: MiniMIDI PWA - Syntesia interactive music game with Game, Config, and Diagnostic tabs"
+
+PAS 4: Crear repository a GitHub
+   1. Ve a: https://github.com/new
+   2. Nom: minimidi-pwa
+   3. Descripció: Interactive Syntesia-style music game PWA with Web Serial
+   4. Create repository (SIN inicialitzar amb README)
+
+PAS 5: Pujar al remote
+   git remote add origin https://github.com/YOUR_USERNAME/minimidi-pwa.git
+   git branch -M main
+   git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+✅ CHECKLIST FINAL ANTES DE PUJAR
+═══════════════════════════════════════════════════════════════════════════════
+
+   [ ] npm run build          - Compilació sin ERRORS
+   [ ] npm run lint           - Sense WARNINGS críticos
+   [ ] git status             - Verifica que git detecta els fitxers
+   [ ] .gitignore correcte    - node_modules/ i dist/ ignorats
+   [ ] README.md              - Actualitzat
+   [ ] QUICKSTART.md          - Actualitzat
+   [ ] package.json           - Versió correcta
+   [ ] No hi ha secrets       - Cap contrasenya al codi
+   [ ] src/ complet           - Tots els .tsx/.ts
+   [ ] public/ complet        - Melodias .txt
+   [ ] GitHub repo creat      - Esperar a tenir URL
+
+═══════════════════════════════════════════════════════════════════════════════
+📈 ESTADÍSTIQUES DEL PROJECTE
+═══════════════════════════════════════════════════════════════════════════════
+
+   Carpetes principals:
+   - src/              ~1500 línies TypeScript
+   - public/           Melodias en format text
+   
+   Fitxers de config:  ~10 fitxers
+   Documentació:       ~15 fitxers .md/.txt
+   
+   Dependencies:       React, Vite, Tone.js, Dexie, etc.
+   
+   Tamaño aproximat del repo (sense node_modules):
+   - Total: ~2 MB
+   - Despres de git: ~300 KB (comprimido)
+
+═══════════════════════════════════════════════════════════════════════════════
+🎯 URLS ÚTILS
+═══════════════════════════════════════════════════════════════════════════════
+
+   1. Crear repository: https://github.com/new
+   2. Settings del repo: https://github.com/YOUR_USERNAME/minimidi-pwa/settings
+   3. Clonació: git clone https://github.com/YOUR_USERNAME/minimidi-pwa.git
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ LLEST! Puja estos fitxers i la PWA estarà accessible a tothom! ✨
+
+═══════════════════════════════════════════════════════════════════════════════

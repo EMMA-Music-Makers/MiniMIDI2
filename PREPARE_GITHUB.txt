@@ -1,0 +1,190 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                  🚀 PREPARACIÓ PWA PER A GITHUB                           ║
+║                                                                            ║
+║  Llistat exacte de TOTS els fitxers que has de pujar al teu repo GitHub   ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════
+📁 FITXERS OBLIGATORIS A PUJAR
+═══════════════════════════════════════════════════════════════════════════════
+
+📂 src/
+   Tots els fitxers aquí (codi TypeScript/React):
+   ├── App.tsx
+   ├── main.tsx
+   ├── index.css
+   ├── components/
+   │   ├── AppHeader.tsx
+   │   ├── ConfigTab.tsx
+   │   ├── DiagnosticTab.tsx
+   │   ├── GameTab.tsx
+   │   ├── NotesConfig.tsx
+   │   └── SerialHandler.tsx
+   ├── services/
+   │   ├── database.ts
+   │   ├── midi.ts
+   │   ├── serial.ts
+   │   └── soundfont.ts
+   ├── data/
+   │   └── defaults.ts
+   ├── types/
+   │   └── index.ts
+   └── styles/
+       ├── global.css
+       ├── AppHeader.css
+       ├── ConfigTab.css
+       ├── GameTab.css
+       └── NotesConfig.css
+
+📂 public/
+   Assets públics:
+   └── assets/
+       └── scores/
+           ├── el-noi-de-la-mare.txt
+           └── tamborilero.txt
+
+📄 Configuració:
+   ✓ package.json
+   ✓ package-lock.json
+   ✓ tsconfig.json
+   ✓ vite.config.js
+   ✓ index.html
+   ✓ .gitignore
+   ✓ .oxlintrc.json
+
+📚 Documentació (tots estos):
+   ✓ README.md                 (Presentació principal)
+   ✓ QUICKSTART.md            (Guia d'inici ràpid)
+   ✓ REFERENCE.md             (Referència tècnica)
+   ✓ DEVELOPMENT.md           (Arquitectura interna)
+   ✓ TESTING.md               (Protocol de testing)
+   ✓ CHECKLIST.md             (Seguiment projecte)
+   ✓ GITHUB_UPLOAD.md         (Aquesta guia en detall)
+
+═══════════════════════════════════════════════════════════════════════════════
+❌ FITXERS QUE NO HAS DE PUJAR (estan en .gitignore automàticament)
+═══════════════════════════════════════════════════════════════════════════════
+
+   ✗ node_modules/            (Se genera amb: npm install)
+   ✗ dist/                    (Se genera amb: npm run build)
+   ✗ *.log                    (Logs de Node)
+   ✗ .vscode/                 (Configuració local)
+   ✗ .idea/                   (Configuració local)
+
+═══════════════════════════════════════════════════════════════════════════════
+⚠️  FITXERS OPCIONALS (pots triar si incloure)
+═══════════════════════════════════════════════════════════════════════════════
+
+   ? setup.ps1                (Facilita setup en Windows)
+   ? setup.sh                 (Facilita setup en Linux/macOS)
+   ? Makefile                 (Facilita comandes)
+
+DOCUMENTACIÓ HISTÓRICA (opcional, pots moure a una carpeta docs/):
+   ? CHANGELOG_SOUNDFONT.md
+   ? SOUNDFONT_INTEGRATION.md
+   ? MAC_ADDRESS_GUIDE.md
+   ? UPLOAD_INSTRUCTIONS.md
+   ? EL_NOI_MELODIA.md
+   ? TESTING_SOUNDFONT.md
+   ? JUEGG_COMPLETAT.md
+   ? FIX_PRESETS_COUNT.md
+   ? ... (altres documents históricos de desarrollo)
+
+═══════════════════════════════════════════════════════════════════════════════
+🎯 PASSADA PER PAS: COM PUJAR A GITHUB
+═══════════════════════════════════════════════════════════════════════════════
+
+PASO 1: Crear repository a GitHub
+   1. Ve a: https://github.com/new
+   2. Nom: minimidi-pwa
+   3. Descripció: Interactive Syntesia-style music game PWA with Web Serial
+   4. Fes-lo públic (opcional)
+   5. NO inicialitzis amb README (ja en tenim)
+   6. Create repository
+
+PASO 2: Preparar el projecte localment
+   cd d:\Personal\Arduino\MiniMIDI\minimidi-pwa
+   
+   # Netejar i compilar
+   npm run build
+   npm run lint
+   
+   # Verificar que el .gitignore és correcte
+   git status
+   
+   # S'han d'ignorar: node_modules/, dist/, *.log
+   # No han d'aparecer a la llista
+
+PASO 3: Inicialitzar Git (si no ho està)
+   git init
+   git add .
+   git commit -m "Initial commit: MiniMIDI PWA - React + Vite + Tone.js + Web Serial"
+   
+PASO 4: Connectar amb GitHub
+   git remote add origin https://github.com/YOUR_USERNAME/minimidi-pwa.git
+   git branch -M main
+   git push -u origin main
+
+PASO 5: Verificar a GitHub
+   - Ve a: https://github.com/YOUR_USERNAME/minimidi-pwa
+   - Verifica que tots els fitxers han pujat correctament
+
+═══════════════════════════════════════════════════════════════════════════════
+📊 RESUM FINAL
+═══════════════════════════════════════════════════════════════════════════════
+
+FITXERS/CARPETES A PUJAR (Essencial):
+   ✓ src/
+   ✓ public/
+   ✓ package.json
+   ✓ package-lock.json
+   ✓ tsconfig.json
+   ✓ vite.config.js
+   ✓ index.html
+   ✓ .gitignore
+   ✓ .oxlintrc.json
+   ✓ README.md
+   ✓ QUICKSTART.md
+   ✓ REFERENCE.md
+   ✓ DEVELOPMENT.md
+   ✓ TESTING.md
+   ✓ CHECKLIST.md
+   ✓ GITHUB_UPLOAD.md
+
+FITXERS A IGNORAR AUTOMÀTICAMENT (ja en .gitignore):
+   ✗ node_modules/
+   ✗ dist/
+   ✗ *.log
+
+FITXERS LOCALS QUE POTS ELIMINAR (opcionals):
+   ? update-gamestab.js
+   ? TEST_PRESETS.js
+   ? upload_minimimdi1.bat
+   ? upload_minimimdi1.ps1
+   ? setup.ps1
+   ? setup.sh
+   ? quick-links.mjs
+
+═══════════════════════════════════════════════════════════════════════════════
+✨ ÚLTIMA VERIFICACIÓ
+═══════════════════════════════════════════════════════════════════════════════
+
+Executar JUST ABANS de pujar:
+
+   npm run build      # Ha de terminar SIN ERRORS
+   npm run lint       # Ha de NO mostrar WARNINGS críticos
+   git status         # Ha de mostrar NOMÉS fitxers .md i src/
+
+   git add .
+   git commit -m "Initial commit: MiniMIDI PWA"
+   git push origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 LLEST! La PWA està a GitHub i altres poden:
+   1. Clonar: git clone https://github.com/YOUR_USERNAME/minimidi-pwa.git
+   2. Instalar: npm install
+   3. Executar: npm run dev
+   4. Compilar: npm run build
+
+═══════════════════════════════════════════════════════════════════════════════
